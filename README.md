@@ -4,7 +4,7 @@ project ini dibuat untuk tugas codingan pada MAN 1 BANDA ACEH
 1. **pengenalan phyton**
    ```bash
    https://github.com/Nahvil-Zhilaal/pengenalan-phyton.git
-   ---
+---
 
 2. **modul ajar versi gdocs**
    ```bash
